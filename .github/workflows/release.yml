@@ -17,7 +17,7 @@ jobs:
 
       - name: Create zip
         run: |
-          zip -r "moonyxk Pack.zip" . -x ".git/*" ".github/*" "README.md"
+          zip -r "notapng Pack.zip" . -x ".git/*" ".github/*" "README.md"
 
       - name: Create release
         env:
@@ -25,17 +25,17 @@ jobs:
         run: |
           TAG="v${{ github.run_number }}"
           SHORT_SHA="${GITHUB_SHA::7}"
-          gh release create "$TAG" "moonyxk Pack.zip#moonyxk Pack.zip" \
+          gh release create "$TAG" "notapng Pack.zip#notapng Pack.zip" \
             --target "$GITHUB_SHA" \
-            --title "moonyxk Pack $TAG" \
+            --title "notapng Pack $TAG" \
             --notes "Automatischer Release für Commit $SHORT_SHA: $(git log -1 --pretty=%s)"
 
       # Pushes made with GITHUB_TOKEN do not trigger this workflow again.
       - name: Update README download link
         run: |
           TAG="v${{ github.run_number }}"
-          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/moonyxk.Pack.zip"
-          LINE="Aktuelle Version: **$TAG** – [moonyxk.Pack.zip]($URL)"
+          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/notapng.Pack.zip"
+          LINE="Aktuelle Version: **$TAG** – [notapng.Pack.zip]($URL)"
           awk -v line="$LINE" '
             /<!-- LATEST-RELEASE:START -->/ { print; print line; skip=1; next }
             /<!-- LATEST-RELEASE:END -->/ { skip=0 }
