@@ -1,12 +1,86 @@
 {
   "pack": {
-    "pack_format": 75,
-    "supported_formats": {
-      "min_inclusive": 18,
-      "max_inclusive": 90
-    },
-    "min_format": 18,
-    "max_format": 90,
-    "description": "lil tweak (twink)"
+    "pack_format": 26,
+    "description": "The Most epic texture pack ever"
+  },
+  "overlays": {
+    "entries": [
+      {
+        "min_format": 84,
+        "max_format": 87,
+        "directory": "overlay_84"
+      },
+      {
+        "min_format": 88,
+        "max_format": 96,
+        "directory": "overlay_88"
+      },
+      {
+        "min_format": 97,
+        "max_format": 999,
+        "directory": "overlay_97"
+      },
+      {
+        "min_format": 69,
+        "max_format": 74,
+        "directory": "overlay_69"
+      },
+      {
+        "min_format": 75,
+        "max_format": 83,
+        "directory": "overlay_75"
+      },
+      {
+        "min_format": 84,
+        "max_format": 87,
+        "directory": "overlay_84_2"
+      },
+      {
+        "min_format": 88,
+        "max_format": 96,
+        "directory": "overlay_88_2"
+      },
+      {
+        "min_format": 97,
+        "max_format": 999,
+        "directory": "overlay_97_2"
+      },
+      {
+        "directory": "26.3",
+        "formats": [
+          97,
+          128
+        ],
+        "min_format": 97,
+        "max_format": 128
+      },
+      {
+        "directory": "26.1",
+        "formats": [
+          84,
+          96
+        ],
+        "min_format": 84,
+        "max_format": 96
+      },
+      {
+        "directory": "1.21.6",
+        "formats": [
+          60,
+          83
+        ],
+        "min_format": 60,
+        "max_format": 83
+      },
+      {
+        "directory": "1.21.2",
+        "formats": [
+          36,
+          59
+        ],
+        "min_format": 36,
+        "max_format": 59
+      }
+    ]
   }
 }
