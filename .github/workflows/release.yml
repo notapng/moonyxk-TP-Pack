@@ -17,7 +17,7 @@ jobs:
 
       - name: Create zip
         run: |
-          zip -r "notapng epic mc tp.zip" . -x ".git/*" ".github/*" "README.md"
+          zip -r "notapng-epic-mc-tp.zip" . -x ".git/*" ".github/*" "README.md"
 
       - name: Create release
         env:
@@ -25,7 +25,7 @@ jobs:
         run: |
           TAG="v${{ github.run_number }}"
           SHORT_SHA="${GITHUB_SHA::7}"
-          gh release create "$TAG" "notapng epic mc tp.zip#notapng epic mc tp.zip" \
+          gh release create "$TAG" "notapng-epic-mc-tp.zip#notapng-epic-mc-tp.zip" \
             --target "$GITHUB_SHA" \
             --title "notapng epic mc tp $TAG" \
             --notes "Automatischer Release für Commit $SHORT_SHA: $(git log -1 --pretty=%s)"
@@ -34,8 +34,8 @@ jobs:
       - name: Update README download link
         run: |
           TAG="v${{ github.run_number }}"
-          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/notapng.Pack.zip"
-          LINE="Aktuelle Version: **$TAG** – [notapng epic mc tp.zip]($URL)"
+          URL="https://github.com/${{ github.repository }}/releases/download/$TAG/notapng-epic-mc-tp.zip"
+          LINE="Aktuelle Version: **$TAG** – [notapng-epic-mc-tp.zip]($URL)"
           awk -v line="$LINE" '
             /<!-- LATEST-RELEASE:START -->/ { print; print line; skip=1; next }
             /<!-- LATEST-RELEASE:END -->/ { skip=0 }
