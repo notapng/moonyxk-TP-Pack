@@ -1,6 +1,8 @@
 {
   "pack": {
     "pack_format": 26,
+    "min_format": 26,
+    "max_format": 128,
     "description": "The Most epic texture pack ever"
   },
   "overlays": {
@@ -8,42 +10,29 @@
       {
         "min_format": 84,
         "max_format": 87,
+        "formats": [
+          84,
+          87
+        ],
         "directory": "overlay_84"
       },
       {
         "min_format": 88,
         "max_format": 96,
+        "formats": [
+          88,
+          96
+        ],
         "directory": "overlay_88"
       },
       {
         "min_format": 97,
         "max_format": 999,
+        "formats": [
+          97,
+          999
+        ],
         "directory": "overlay_97"
-      },
-      {
-        "min_format": 69,
-        "max_format": 74,
-        "directory": "overlay_69"
-      },
-      {
-        "min_format": 75,
-        "max_format": 83,
-        "directory": "overlay_75"
-      },
-      {
-        "min_format": 84,
-        "max_format": 87,
-        "directory": "overlay_84_2"
-      },
-      {
-        "min_format": 88,
-        "max_format": 96,
-        "directory": "overlay_88_2"
-      },
-      {
-        "min_format": 97,
-        "max_format": 999,
-        "directory": "overlay_97_2"
       },
       {
         "directory": "26.3",
