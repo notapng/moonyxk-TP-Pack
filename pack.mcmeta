@@ -2,18 +2,18 @@
   "pack": {
     "description": "The Most epic texture pack ever",
     "min_format": [97, 1],
-    "max_format": [97, 1]
+    "max_format": [104, 0]
   },
   "overlays": {
     "entries": [
       {
         "min_format": [97, 1],
-        "max_format": [97, 1],
+        "max_format": [104, 0],
         "directory": "overlay_97"
       },
       {
         "min_format": [97, 1],
-        "max_format": [97, 1],
+        "max_format": [104, 0],
         "directory": "26.3"
       }
     ]
