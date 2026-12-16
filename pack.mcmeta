@@ -1,74 +1,20 @@
 {
   "pack": {
-    "pack_format": 26,
-    "min_format": 26,
-    "max_format": 128,
-    "description": "The Most epic texture pack ever"
+    "description": "The Most epic texture pack ever",
+    "min_format": [97, 1],
+    "max_format": [97, 1]
   },
   "overlays": {
     "entries": [
       {
-        "min_format": 84,
-        "max_format": 87,
-        "formats": [
-          84,
-          87
-        ],
-        "directory": "overlay_84"
-      },
-      {
-        "min_format": 88,
-        "max_format": 96,
-        "formats": [
-          88,
-          96
-        ],
-        "directory": "overlay_88"
-      },
-      {
-        "min_format": 97,
-        "max_format": 999,
-        "formats": [
-          97,
-          999
-        ],
+        "min_format": [97, 1],
+        "max_format": [97, 1],
         "directory": "overlay_97"
       },
       {
-        "directory": "26.3",
-        "formats": [
-          97,
-          128
-        ],
-        "min_format": 97,
-        "max_format": 128
-      },
-      {
-        "directory": "26.1",
-        "formats": [
-          84,
-          96
-        ],
-        "min_format": 84,
-        "max_format": 96
-      },
-      {
-        "directory": "1.21.6",
-        "formats": [
-          60,
-          83
-        ],
-        "min_format": 60,
-        "max_format": 83
-      },
-      {
-        "directory": "1.21.2",
-        "formats": [
-          36,
-          59
-        ],
-        "min_format": 36,
-        "max_format": 59
+        "min_format": [97, 1],
+        "max_format": [97, 1],
+        "directory": "26.3"
       }
     ]
   }
