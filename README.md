@@ -9,7 +9,7 @@ Minecraft Texture Pack von notapng.
 Dieser Link zeigt immer automatisch auf das neueste Release.
 
 <!-- LATEST-RELEASE:START -->
-Aktuelle Version: **v3** – [notapng.Pack.zip](https://github.com/notapng/moonyxk-TP-Pack/releases/download/v3/notapng.Pack.zip)
+Aktuelle Version: **v6** – [notapng epic mc tp.zip](https://github.com/notapng/notapng-epic-mc-tp/releases/download/v6/notapng.Pack.zip)
 <!-- LATEST-RELEASE:END -->
 
 Alle Versionen: [Releases](https://github.com/notapng/notapng-TP-Pack/releases)
